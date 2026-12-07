@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T19:29:19.460539+00:00",
+  "checkedAt": "2026-12-07T19:38:20.813164+00:00",
   "catalogueSequence": 6,
   "catalogueChanged": false,
   "knownReferences": [
@@ -2443,18 +2443,18 @@
     "cacheHits": 0,
     "candidates": 0,
     "categoriesVisited": 8,
-    "categoryFrontier": 51,
+    "categoryFrontier": 60,
     "discoveredReferences": 0,
     "documentDownloads": 0,
     "downloaded": 0,
     "eligibleDocuments": 0,
     "errors": 0,
     "identityAccepted": 0,
-    "indexedFiles": 576,
+    "indexedFiles": 535,
     "licenseAccepted": 0,
     "models": 269,
     "modelsSearched": 24,
-    "networkBytes": 498313,
+    "networkBytes": 464277,
     "networkRequests": 13,
     "newReferences": 0,
     "notModified": 0,
@@ -2469,61 +2469,61 @@
     "configSHA256": "69041b24a43106316e337ff919bbf8ac19627bb0bedd335ce4a8f89c85552bda",
     "discoveredReferences": 34,
     "documentDownloads": 7,
-    "elapsedSeconds": 91.79860308299999,
+    "elapsedSeconds": 83.983103625,
     "eligibleDocuments": 16,
     "errors": 7,
-    "heapUsedBytes": 10936488,
+    "heapUsedBytes": 14833760,
     "mode": "live-network",
-    "networkBytes": 2342405,
+    "networkBytes": 2342534,
     "networkRequests": 45,
     "newReferences": 0,
     "notModified": 0,
     "rightsRejected": 12,
-    "runId": "2026-11-30T19-25-10-780Z-f9a864",
-    "startedAt": "2026-11-30T19:25:10.779Z",
+    "runId": "2026-12-07T19-34-19-729Z-1515d7",
+    "startedAt": "2026-12-07T19:34:19.727Z",
     "unchangedDocuments": 7,
     "uniqueReferencesInState": 23
   },
-  "runID": "46493056789",
+  "runID": "47901113165",
   "documentaryErrors": [
     {
-      "at": "2026-11-30T19:26:42.544Z",
+      "at": "2026-12-07T19:35:43.680Z",
       "error": "Request budget exhausted",
       "status": 0,
       "where": "ia:1308030R.nlm.nih.gov"
     },
     {
-      "at": "2026-11-30T19:26:42.560Z",
+      "at": "2026-12-07T19:35:43.682Z",
       "error": "Request budget exhausted",
       "status": 0,
       "where": "ia:micro_IA41152603_0166"
     },
     {
-      "at": "2026-11-30T19:26:42.562Z",
+      "at": "2026-12-07T19:35:43.686Z",
       "error": "Request budget exhausted",
       "status": 0,
       "where": "ia:PAM360-527"
     },
     {
-      "at": "2026-11-30T19:26:42.565Z",
+      "at": "2026-12-07T19:35:43.688Z",
       "error": "Request budget exhausted",
       "status": 0,
       "where": "ia:TBMED121"
     },
     {
-      "at": "2026-11-30T19:26:42.568Z",
+      "at": "2026-12-07T19:35:43.690Z",
       "error": "Request budget exhausted",
       "status": 0,
       "where": "ia:TBMED121-nsia"
     },
     {
-      "at": "2026-11-30T19:26:42.571Z",
+      "at": "2026-12-07T19:35:43.692Z",
       "error": "Request budget exhausted",
       "status": 0,
       "where": "ia:TM1-440"
     },
     {
-      "at": "2026-11-30T19:26:42.576Z",
+      "at": "2026-12-07T19:35:43.696Z",
       "error": "Request budget exhausted",
       "status": 0,
       "where": "ia:worldarmyuniform00andr"
@@ -4594,7 +4594,7 @@
       "id": "ia:1308030R.nlm.nih.gov",
       "status": "pending-error",
       "firstSeen": "2026-11-16T15:53:52.106Z",
-      "lastSeen": "2026-11-30T19:26:35.837Z",
+      "lastSeen": "2026-12-07T19:35:36.623Z",
       "sourceID": "ia-clothing",
       "title": "Equipment, clothing, and tent pitching"
     },
@@ -4602,7 +4602,7 @@
       "id": "ia:micro_IA41152603_0166",
       "status": "pending-error",
       "firstSeen": "2026-11-16T15:54:15.974Z",
-      "lastSeen": "2026-11-30T19:26:42.558Z",
+      "lastSeen": "2026-12-07T19:35:43.681Z",
       "sourceID": "ia-clothing",
       "title": "Fitting of Army uniforms and footwear"
     },
@@ -4610,7 +4610,7 @@
       "id": "ia:PAM360-527",
       "status": "pending-error",
       "firstSeen": "2026-11-16T15:54:17.603Z",
-      "lastSeen": "2026-11-30T19:26:42.561Z",
+      "lastSeen": "2026-12-07T19:35:43.683Z",
       "sourceID": "ia-clothing",
       "title": "PAM 360-527 Uniforms Of Seven Allies"
     },
@@ -4618,7 +4618,7 @@
       "id": "ia:TBMED121",
       "status": "pending-error",
       "firstSeen": "2026-11-16T15:54:18.312Z",
-      "lastSeen": "2026-11-30T19:26:42.564Z",
+      "lastSeen": "2026-12-07T19:35:43.687Z",
       "sourceID": "ia-clothing",
       "title": "War Department Technical Bulletin TB MED 121 Impregnation of Clothing With Insect Repellent (Dimethyl Phthlalate)"
     },
@@ -4626,7 +4626,7 @@
       "id": "ia:TBMED121-nsia",
       "status": "pending-error",
       "firstSeen": "2026-11-16T15:54:19.460Z",
-      "lastSeen": "2026-11-30T19:26:42.566Z",
+      "lastSeen": "2026-12-07T19:35:43.689Z",
       "sourceID": "ia-clothing",
       "title": "War Department Technical Bulletin TB MED Impregnation of Clothing With Insect Repellent (Dimethyl Phthlalate)"
     },
@@ -4634,7 +4634,7 @@
       "id": "ia:TM1-440",
       "status": "pending-error",
       "firstSeen": "2026-11-16T15:54:20.417Z",
-      "lastSeen": "2026-11-30T19:26:42.569Z",
+      "lastSeen": "2026-12-07T19:35:43.691Z",
       "sourceID": "ia-clothing",
       "title": "TM 1-440 Parachutes, Aircraft Fabrics, And Clothing, 1941",
       "fileDescriptor": {
@@ -4648,7 +4648,7 @@
       "id": "ia:worldarmyuniform00andr",
       "status": "pending-error",
       "firstSeen": "2026-11-16T15:54:24.175Z",
-      "lastSeen": "2026-11-30T19:26:42.573Z",
+      "lastSeen": "2026-12-07T19:35:43.694Z",
       "sourceID": "ia-clothing",
       "title": "World army uniforms since 1939"
     },
@@ -4656,7 +4656,7 @@
       "id": "ia:soldiers-handbook-for-individual-operations-and-survival-in-cold-weather-areas-tc-21-3",
       "status": "pending-run-document-budget",
       "firstSeen": "2026-11-16T15:54:55.495Z",
-      "lastSeen": "2026-11-30T19:25:39.764Z",
+      "lastSeen": "2026-12-07T19:34:56.271Z",
       "sourceID": "ia-cold-weather",
       "title": "Soldier's Handbook For Individual Operations And Survival In Cold Weather Areas - TC 21-3"
     },
@@ -4664,7 +4664,7 @@
       "id": "ia:07540970R.nlm.nih.gov",
       "status": "unchanged",
       "firstSeen": "2026-11-16T15:53:38.723Z",
-      "lastSeen": "2026-11-30T19:26:35.835Z",
+      "lastSeen": "2026-12-07T19:35:43.697Z",
       "sourceID": "ia-clothing",
       "title": "Principles of cold weather clothing and equipment",
       "fileDescriptor": {
@@ -4678,7 +4678,7 @@
       "id": "ia:careuseofindivid00unit",
       "status": "excluded",
       "firstSeen": "2026-11-16T15:53:58.414Z",
-      "lastSeen": "2026-11-30T19:26:42.546Z",
+      "lastSeen": "2026-12-07T19:35:43.701Z",
       "sourceID": "ia-clothing",
       "title": "Care and use of individual clothing and equipment"
     },
@@ -4686,7 +4686,7 @@
       "id": "ia:FM21-15-nsia",
       "status": "unchanged",
       "firstSeen": "2026-11-16T15:53:58.462Z",
-      "lastSeen": "2026-11-30T19:26:42.549Z",
+      "lastSeen": "2026-12-07T19:35:43.704Z",
       "sourceID": "ia-clothing",
       "title": "FM 21-15 Individual Clothing and Equipment",
       "fileDescriptor": {
@@ -4700,7 +4700,7 @@
       "id": "ia:FM2115-nsia",
       "status": "unchanged",
       "firstSeen": "2026-11-16T15:54:02.210Z",
-      "lastSeen": "2026-11-30T19:26:42.554Z",
+      "lastSeen": "2026-12-07T19:35:43.708Z",
       "sourceID": "ia-clothing",
       "title": "FM 21-15 Individual Clothing And Equipment 1945",
       "fileDescriptor": {
@@ -4714,7 +4714,7 @@
       "id": "ia:101708855.nlm.nih.gov",
       "status": "collected",
       "firstSeen": "2026-11-16T15:54:26.207Z",
-      "lastSeen": "2026-11-30T19:25:23.191Z",
+      "lastSeen": "2026-12-07T19:34:24.701Z",
       "sourceID": "ia-cold-weather",
       "title": "ATSC cold weather tests : winter 1944-1945",
       "fileDescriptor": {
@@ -4728,7 +4728,7 @@
       "id": "ia:fm-31-70-basic-cold-weather-manual-1968",
       "status": "collected",
       "firstSeen": "2026-11-16T15:54:39.327Z",
-      "lastSeen": "2026-11-30T19:25:31.341Z",
+      "lastSeen": "2026-12-07T19:34:32.870Z",
       "sourceID": "ia-cold-weather",
       "title": "FM 31-70 Basic Cold Weather Manual 1968",
       "fileDescriptor": {
@@ -4742,7 +4742,7 @@
       "id": "ia:FM10-6-nsia",
       "status": "unchanged",
       "firstSeen": "2026-11-16T15:54:42.140Z",
-      "lastSeen": "2026-11-30T19:26:18.937Z",
+      "lastSeen": "2026-12-07T19:35:28.101Z",
       "sourceID": "ia-quartermaster-catalogues",
       "title": "FM 10-6 Quartermaster Supply Company",
       "fileDescriptor": {
@@ -4756,7 +4756,7 @@
       "id": "ia:ProblemsOfMedicalEvacuationInColdWeather",
       "status": "excluded",
       "firstSeen": "2026-11-16T15:54:55.486Z",
-      "lastSeen": "2026-11-30T19:25:12.553Z",
+      "lastSeen": "2026-12-07T19:34:48.780Z",
       "sourceID": "ia-cold-weather",
       "title": "Problems Of Medical Evacuation In Cold Weather"
     },
@@ -4764,7 +4764,7 @@
       "id": "ia:TM9-207",
       "status": "excluded",
       "firstSeen": "2026-11-16T15:54:55.488Z",
-      "lastSeen": "2026-11-30T19:25:19.218Z",
+      "lastSeen": "2026-12-07T19:34:55.124Z",
       "sourceID": "ia-cold-weather",
       "title": "TM 9-207 Ordnance Materiel in Extreme Cold Weather 0\u00b0 To -65\u00b0 F"
     },
@@ -4772,7 +4772,7 @@
       "id": "ia:fm-9-207-operations-and-maintenance-of-ordnance-materials-in-cold-weather-1998",
       "status": "excluded",
       "firstSeen": "2026-11-16T15:54:55.490Z",
-      "lastSeen": "2026-11-30T19:25:37.928Z",
+      "lastSeen": "2026-12-07T19:34:56.698Z",
       "sourceID": "ia-cold-weather",
       "title": "FM 9-207 Operations And Maintenance Of Ordnance Materials In Cold Weather 1998"
     },
@@ -4780,7 +4780,7 @@
       "id": "ia:ost-military-doctrine-fm9_207",
       "status": "excluded",
       "firstSeen": "2026-11-16T15:54:55.492Z",
-      "lastSeen": "2026-11-30T19:25:38.486Z",
+      "lastSeen": "2026-12-07T19:34:57.736Z",
       "sourceID": "ia-cold-weather",
       "title": "OPERATIONS AND MAINTENANCE OF ORDNANCE MATERIEL IN COLD WEATHER"
     },
@@ -4788,7 +4788,7 @@
       "id": "ia:FM21-15",
       "status": "excluded",
       "firstSeen": "2026-11-23T18:16:00.165Z",
-      "lastSeen": "2026-11-30T19:26:34.957Z",
+      "lastSeen": "2026-12-07T19:35:35.706Z",
       "sourceID": "ia-clothing-repair",
       "title": "FM 21-15 Individual Clothing and Equipment, 1945"
     },
@@ -4796,7 +4796,7 @@
       "id": "ia:FM2115",
       "status": "excluded",
       "firstSeen": "2026-11-23T18:16:00.937Z",
-      "lastSeen": "2026-11-30T19:26:34.964Z",
+      "lastSeen": "2026-12-07T19:35:35.713Z",
       "sourceID": "ia-clothing-repair",
       "title": "FM 21-15 Individual Clothing And Equipment, 1945"
     },
@@ -4804,7 +4804,7 @@
       "id": "ia:equipmentpackclo00unit",
       "status": "excluded",
       "firstSeen": "2026-11-23T18:16:33.856Z",
-      "lastSeen": "2026-11-30T19:26:21.446Z",
+      "lastSeen": "2026-12-07T19:35:29.003Z",
       "sourceID": "ia-naval-clothing",
       "title": "Equipment pack and clothing"
     },
@@ -4812,7 +4812,7 @@
       "id": "ia:UniformsOfTheUnitedStatesNavy17761898",
       "status": "collected",
       "firstSeen": "2026-11-23T18:16:40.376Z",
-      "lastSeen": "2026-11-30T19:26:27.030Z",
+      "lastSeen": "2026-12-07T19:35:31.035Z",
       "sourceID": "ia-naval-clothing",
       "title": "Uniforms Of The United States Navy 1776-1898",
       "fileDescriptor": {
@@ -4915,251 +4915,20 @@
       "https://commons.wikimedia.org/wiki/Category:U.S.Army_Officers_Uniforms_%26_Equipments_(1912)",
       "https://commons.wikimedia.org/wiki/Category:Uniform_of_the_Army_of_the_United_States,_illustrated,_from_1774_to_1889",
       "https://commons.wikimedia.org/wiki/Category:Female_people_wearing_green_jackets",
-      "https://commons.wikimedia.org/wiki/Category:Male_people_wearing_green_jackets"
+      "https://commons.wikimedia.org/wiki/Category:Male_people_wearing_green_jackets",
+      "https://commons.wikimedia.org/wiki/Category:Battle_Dress_Uniform_by_year",
+      "https://commons.wikimedia.org/wiki/Category:Desert_Battle_Dress_Uniform_by_year",
+      "https://commons.wikimedia.org/wiki/Category:Desert_Camouflage_Uniform_by_year",
+      "https://commons.wikimedia.org/wiki/Category:Navy_Service_Uniform_by_year",
+      "https://commons.wikimedia.org/wiki/Category:Navy_Working_Uniform_by_year",
+      "https://commons.wikimedia.org/wiki/Category:Tropical_Combat_Uniform_(United_States_Military)_by_year",
+      "https://commons.wikimedia.org/wiki/Category:Military_uniforms_of_the_United_States",
+      "https://commons.wikimedia.org/wiki/Category:United_States_Armed_Forces_by_year",
+      "https://commons.wikimedia.org/wiki/Category:Categories_of_the_United_States_by_year"
     ],
-    "categoryOffset": 24,
-    "modelOffset": 72,
+    "categoryOffset": 32,
+    "modelOffset": 96,
     "index": [
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:First ID Soldiers conduct ACFT in Poland (5295505).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:First_ID_Soldiers_conduct_ACFT_in_Poland_(5295505).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Flickr - The U.S. Army - Army strong.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Army_strong.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Flickr - The U.S. Army - NCO continues to inspire.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_NCO_continues_to_inspire.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Flickr - The U.S. Army - Uphill challenge.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Uphill_challenge.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:JMRC Best Warrior Competition 150317-A-FN852-008.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:JMRC_Best_Warrior_Competition_150317-A-FN852-008.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:JMRC Best Warrior Competition 150317-A-SG416-001.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:JMRC_Best_Warrior_Competition_150317-A-SG416-001.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:JMRC Best Warrior Competition 150317-A-SG416-003.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:JMRC_Best_Warrior_Competition_150317-A-SG416-003.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:JMRC Best Warrior Competition 150317-A-WG858-003.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:JMRC_Best_Warrior_Competition_150317-A-WG858-003.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Komplet IPFU.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Komplet_IPFU.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Morning Physical Training DVIDS100978.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Morning_Physical_Training_DVIDS100978.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Morning Physical Training DVIDS100980.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Morning_Physical_Training_DVIDS100980.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Physical Fitness Test (25799372537).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Physical_Fitness_Test_(25799372537).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Service members perform physical training as part of stress management 150729-M-GO800-063.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Service_members_perform_physical_training_as_part_of_stress_management_150729-M-GO800-063.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:SGT Timothy Collins (7789484376).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:SGT_Timothy_Collins_(7789484376).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Sgt. 1st Class Jesus Arellano performs the Army Physical Fitness Test (7682510988).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Sgt._1st_Class_Jesus_Arellano_performs_the_Army_Physical_Fitness_Test_(7682510988).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Sgt. Erin Van Maanen performs the Army Physical Fitness Test (7682700864).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Sgt._Erin_Van_Maanen_performs_the_Army_Physical_Fitness_Test_(7682700864).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Soldier Show cast get pumped for a physical training scene 150418-A-ZZ999-001.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Soldier_Show_cast_get_pumped_for_a_physical_training_scene_150418-A-ZZ999-001.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:SPC Samuel Karoki (7789482574).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:SPC_Samuel_Karoki_(7789482574).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Spc. Reed Jaracz APFT (7684014456).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Spc._Reed_Jaracz_APFT_(7684014456).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Spc. Reed Jaracz performs the Army Physical Fitness Test (7682508822).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Spc._Reed_Jaracz_performs_the_Army_Physical_Fitness_Test_(7682508822).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Spc. Simranpreet Singh Lamba stretches alongside fellow Soldiers during physical training.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Spc._Simranpreet_Singh_Lamba_stretches_alongside_fellow_Soldiers_during_physical_training.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Staff Sgt. Lorenzo Graham APFT (7684014280).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Staff_Sgt._Lorenzo_Graham_APFT_(7684014280).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:Staff Sgt. Matthew Senna performs the Army Physical Fitness Test (7682506614).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Staff_Sgt._Matthew_Senna_performs_the_Army_Physical_Fitness_Test_(7682506614).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:The 2-mile run (4830450079).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:The_2-mile_run_(4830450079).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326899).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326899).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326902).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326902).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326908).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326908).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326920).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326920).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326926).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326926).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326935).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326935).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326944).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326944).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U S Army Europe Best Warrior Competition (5326995).jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Europe_Best_Warrior_Competition_(5326995).jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U.S. and Indian soldiers perform physical fitness together during Yudh Abhyas 2014.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U.S._and_Indian_soldiers_perform_physical_fitness_together_during_Yudh_Abhyas_2014.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U.S. Army Pfc. Julian Alvarez, assigned to the 1st Battalion, 4th Infantry Regiment, performs push-ups during the Joint Multinational Training Command Best Warrior Competition at the Grafenwoehr Training Area 130508-A-BS310-014.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U.S._Army_Pfc._Julian_Alvarez,_assigned_to_the_1st_Battalion,_4th_Infantry_Regiment,_performs_push-ups_during_the_Joint_Multinational_Training_Command_Best_Warrior_Competition_at_the_Grafenwoehr_Training_Area_130508-A-BS310-014.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U.S. Army Sgt. 1st Class Jeremy Carver, center, with Bravo Company, Recruiting and Retention Battalion, Oregon Army National Guard performs push-ups during a Physical Training test while competing in 130725-Z-MZ730-005.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U.S._Army_Sgt._1st_Class_Jeremy_Carver,_center,_with_Bravo_Company,_Recruiting_and_Retention_Battalion,_Oregon_Army_National_Guard_performs_push-ups_during_a_Physical_Training_test_while_competing_in_130725-Z-MZ730-005.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U.S. Army Sgt. Alberto Quintanaromero with Headquarters and Headquarters Company, 3rd Medical Command, competes in the two mile run portion of the Army Physical Fitness Test, during the 2013 Army Reserve Best 130624-A-EG138-226.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U.S._Army_Sgt._Alberto_Quintanaromero_with_Headquarters_and_Headquarters_Company,_3rd_Medical_Command,_competes_in_the_two_mile_run_portion_of_the_Army_Physical_Fitness_Test,_during_the_2013_Army_Reserve_Best_130624-A-EG138-226.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U.S., Singaporean soldiers bond through sport 130717-A-TQ357-021.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U.S.,_Singaporean_soldiers_bond_through_sport_130717-A-TQ357-021.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U.S., Singaporean soldiers bond through sport 130717-A-TQ357-033.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U.S.,_Singaporean_soldiers_bond_through_sport_130717-A-TQ357-033.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:U.S., Singaporean soldiers bond through sport 130718-A-YE732-001.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:U.S.,_Singaporean_soldiers_bond_through_sport_130718-A-YE732-001.jpg"
-      },
-      {
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
-        "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
-        "title": "File:US Army 51070 Soldiers, assigned to the 1st Battalion, 9th Cavalry Regiment, 4th Brigade Combat Team, 1st Cavalry Division, perform dumbbell thrusts during CrossFit physical training at Fort Hood's Wellness Center.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:US_Army_51070_Soldiers,_assigned_to_the_1st_Battalion,_9th_Cavalry_Regiment,_4th_Brigade_Combat_Team,_1st_Cavalry_Division,_perform_dumbbell_thrusts_during_CrossFit_physical_training_at_Fort_Hood%27s_Wellness_Center.jpg"
-      },
       {
         "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_physical_training_uniform",
         "indexSHA256": "7b144e51fc1899e6ecaeff2867a1fc9b1f3596bfad5835104544107459f47956",
@@ -7525,400 +7294,610 @@
         "url": "https://commons.wikimedia.org/wiki/File:WAC_uniforms,_1960s-1970s_-_Fort_Devens_Museum_-_DSC07201.JPG"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Shoulder_Straps_and_Braid_on_Cuffs_of_Officers%27_Great_Coats_to_Indicate_Rank,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_24_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Shoulder Straps and Braid on Cuffs of Officers' Great Coats to Indicate Rank, from- Uniform of the army of the United States, 1882 (page 24 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Shoulder_Straps_and_Braid_on_Cuffs_of_Officers%27_Great_Coats_to_Indicate_Rank,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_24_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:2nd_Corps_of_Cadets_1785-1894_by_Boston_Public_Library.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:2nd Corps of Cadets 1785-1894 by Boston Public Library.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:2nd_Corps_of_Cadets_1785-1894_by_Boston_Public_Library.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Army_Uniform_Template.png",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Army Uniform Template.png",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Army_Uniform_Template.png"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Captain,_Infantry,_Fatigue_Dress,_United_States_Army,_1886,_from_the_Military_Series_(N224)_issued_by_Kinney_Tobacco_Company_to_promote_Sweet_Caporal_Cigarettes_MET_DPB872413.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Captain, Infantry, Fatigue Dress, United States Army, 1886, from the Military Series (N224) issued by Kinney Tobacco Company to promote Sweet Caporal Cigarettes MET DPB872413.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Captain,_Infantry,_Fatigue_Dress,_United_States_Army,_1886,_from_the_Military_Series_(N224)_issued_by_Kinney_Tobacco_Company_to_promote_Sweet_Caporal_Cigarettes_MET_DPB872413.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:QUIPS_AND_CRANKS_-_1918_(1918)_(14783223452).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:QUIPS AND CRANKS - 1918 (1918) (14783223452).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:QUIPS_AND_CRANKS_-_1918_(1918)_(14783223452).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Shoulder_knots_detail,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_22_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Shoulder knots detail, from- Uniform of the army of the United States, 1882 (page 22 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Shoulder_knots_detail,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_22_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:The_United_States_Army_Uniform_(January_2008).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:The United States Army Uniform (January 2008).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:The_United_States_Army_Uniform_(January_2008).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:U._S._Military_Academy_Full_Dress_Cap_of_Cadet,_Badge_for_Cadet_Dress_Cap,_Helmet_Spike,_Base_for_Helmet_Spike_and_Plume_Socket_for_Helmet,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_26_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:U. S. Military Academy Full Dress Cap of Cadet, Badge for Cadet Dress Cap, Helmet Spike, Base for Helmet Spike and Plume Socket for Helmet, from- Uniform of the army of the United States, 1882 (page 26 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:U._S._Military_Academy_Full_Dress_Cap_of_Cadet,_Badge_for_Cadet_Dress_Cap,_Helmet_Spike,_Base_for_Helmet_Spike_and_Plume_Socket_for_Helmet,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_26_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_10_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 10 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_10_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_11_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 11 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_11_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_12_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 12 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_12_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_13_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 13 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_13_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_14_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 14 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_14_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_15_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 15 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_15_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_16_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 16 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_16_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_17_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 17 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_17_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_18_crop).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Uniform of the army of the United States, 1882 (page 18 crop).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882_(page_18_crop).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Union_soldier_1858.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:Union soldier 1858.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:Union_soldier_1858.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:United_States_Military_Academy_uniform_in_1882_art,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_13_crop)_(cropped).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
+        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054",
         "title": "File:United States Military Academy uniform in 1882 art, from- Uniform of the army of the United States, 1882 (page 13 crop) (cropped).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Prints",
-        "indexSHA256": "1bab42bb27eef4396e1902d6730ce5d20458f3cfc1e7c146ea5afdf4535f8054"
+        "url": "https://commons.wikimedia.org/wiki/File:United_States_Military_Academy_uniform_in_1882_art,_from-_Uniform_of_the_army_of_the_United_States,_1882_(page_13_crop)_(cropped).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_and_dress_of_the_Army_of_the_United_States_1861_(IA_101652064.nlm.nih.gov).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Regulations for the uniform and dress of the Army of the United States 1861 (IA 101652064.nlm.nih.gov).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_and_dress_of_the_Army_of_the_United_States_1861_(IA_101652064.nlm.nih.gov).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:AR-670-1_-_Guide_to_the_Wear_and_Appearance_of_Army_Uniforms_and_Insignia_(May_25,_2017).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:AR-670-1 - Guide to the Wear and Appearance of Army Uniforms and Insignia (May 25, 2017).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:AR-670-1_-_Guide_to_the_Wear_and_Appearance_of_Army_Uniforms_and_Insignia_(May_25,_2017).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army_(IA_armyuniformregs00unitrich).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Regulations for the uniform of the United States Army (IA armyuniformregs00unitrich).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army_(IA_armyuniformregs00unitrich).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army._January_25,_1912_(IA_cu31924030748838).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Specifications for the uniform of the United States Army. January 25, 1912 (IA cu31924030748838).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army._January_25,_1912_(IA_cu31924030748838).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Regulations_and_decisions_pertaining_to_the_uniform_of_the_Army_of_the_United_States_(IA_regulationsdecis00unitrich).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Regulations and decisions pertaining to the uniform of the Army of the United States (IA regulationsdecis00unitrich).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Regulations_and_decisions_pertaining_to_the_uniform_of_the_Army_of_the_United_States_(IA_regulationsdecis00unitrich).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army.._(IA_regulationsforun00unit).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Regulations for the uniform of the United States Army.. (IA regulationsforun00unit).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army.._(IA_regulationsforun00unit).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army,_1917_(IA_regulationsforun00unitiala).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Regulations for the uniform of the United States Army, 1917 (IA regulationsforun00unitiala).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army,_1917_(IA_regulationsforun00unitiala).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army_(IA_regulationsforun00unitrich).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Regulations for the uniform of the United States Army (IA regulationsforun00unitrich).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Regulations_for_the_uniform_of_the_United_States_Army_(IA_regulationsforun00unitrich).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army._January_25,_1912_(IA_s00pecificationsfounitrich).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Specifications for the uniform of the United States Army. January 25, 1912 (IA s00pecificationsfounitrich).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army._January_25,_1912_(IA_s00pecificationsfounitrich).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army,_1917_(IA_specificationsfo00unitiala).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Specifications for the uniform of the United States Army, 1917 (IA specificationsfo00unitiala).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army,_1917_(IA_specificationsfo00unitiala).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army_(IA_specificationsfo00unitrich).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Specifications for the uniform of the United States Army (IA specificationsfo00unitrich).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_Army_(IA_specificationsfo00unitrich).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_army_(IA_specificationsfo01unit).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Specifications for the uniform of the United States army (IA specificationsfo01unit).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_army_(IA_specificationsfo01unit).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_army_(IA_specificationsfo02unit).pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Specifications for the uniform of the United States army (IA specificationsfo02unit).pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Specifications_for_the_uniform_of_the_United_States_army_(IA_specificationsfo02unit).pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Survey_of_U.S._Army_Uniforms,_Weapons_and_Accoutrements_(2007),_by_David_Cole.pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Survey of U.S. Army Uniforms, Weapons and Accoutrements (2007), by David Cole.pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Survey_of_U.S._Army_Uniforms,_Weapons_and_Accoutrements_(2007),_by_David_Cole.pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882.pdf",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
+        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7",
         "title": "File:Uniform of the army of the United States, 1882.pdf",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:United_States_Army_Uniform_Texts",
-        "indexSHA256": "7049a468bce36c6b3b2ff219e888dcdec1b1187b5216ad578a585b527c58b3b7"
+        "url": "https://commons.wikimedia.org/wiki/File:Uniform_of_the_army_of_the_United_States,_1882.pdf"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Alys_Mumford_(26044489011).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
+        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192",
         "title": "File:Alys Mumford (26044489011).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
-        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192"
+        "url": "https://commons.wikimedia.org/wiki/File:Alys_Mumford_(26044489011).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Hamilton_DSC_5106_(39717682892).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
+        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192",
         "title": "File:Hamilton DSC 5106 (39717682892).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
-        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192"
+        "url": "https://commons.wikimedia.org/wiki/File:Hamilton_DSC_5106_(39717682892).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E6%97%A5%E5%87%BA%E5%BA%B7%E5%9F%8E_Lohas_Park_MTR_Station_concourse_%E6%96%B9%E5%9C%8B%E7%8F%8A_Fong_Kwok_Shan_Chritine_September_2021_SS2_01.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
+        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192",
         "title": "File:HK SKD TKO \u65e5\u51fa\u5eb7\u57ce Lohas Park MTR Station concourse \u65b9\u570b\u73ca Fong Kwok Shan Chritine September 2021 SS2 01.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
-        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192"
+        "url": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E6%97%A5%E5%87%BA%E5%BA%B7%E5%9F%8E_Lohas_Park_MTR_Station_concourse_%E6%96%B9%E5%9C%8B%E7%8F%8A_Fong_Kwok_Shan_Chritine_September_2021_SS2_01.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E6%97%A5%E5%87%BA%E5%BA%B7%E5%9F%8E_Lohas_Park_MTR_Station_concourse_%E6%96%B9%E5%9C%8B%E7%8F%8A_Fong_Kwok_Shan_Chritine_September_2021_SS2_02.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
+        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192",
         "title": "File:HK SKD TKO \u65e5\u51fa\u5eb7\u57ce Lohas Park MTR Station concourse \u65b9\u570b\u73ca Fong Kwok Shan Chritine September 2021 SS2 02.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
-        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192"
+        "url": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E6%97%A5%E5%87%BA%E5%BA%B7%E5%9F%8E_Lohas_Park_MTR_Station_concourse_%E6%96%B9%E5%9C%8B%E7%8F%8A_Fong_Kwok_Shan_Chritine_September_2021_SS2_02.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:New_Balance_shoes_and_Aorus_football_table_(52593376310).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
+        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192",
         "title": "File:New Balance shoes and Aorus football table (52593376310).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
-        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192"
+        "url": "https://commons.wikimedia.org/wiki/File:New_Balance_shoes_and_Aorus_football_table_(52593376310).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Paf_Open_2012_(7905848292).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
+        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192",
         "title": "File:Paf Open 2012 (7905848292).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
-        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192"
+        "url": "https://commons.wikimedia.org/wiki/File:Paf_Open_2012_(7905848292).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Smiling_woman_in_Hautmont_(DSC04368).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
+        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192",
         "title": "File:Smiling woman in Hautmont (DSC04368).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:People_wearing_green_jackets",
-        "indexSHA256": "9063738a0b93586ef227664c73a3fd3338772b4fe481a5b35e1627dd2a9fd192"
+        "url": "https://commons.wikimedia.org/wiki/File:Smiling_woman_in_Hautmont_(DSC04368).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_in_Germany_(restored).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
+        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c",
         "title": "File:Elvis Presley in Germany (restored).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
-        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c"
+        "url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_in_Germany_(restored).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_in_Germany_2_(cropped).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
+        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c",
         "title": "File:Elvis Presley in Germany 2 (cropped).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
-        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c"
+        "url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_in_Germany_2_(cropped).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_in_Germany.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
+        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c",
         "title": "File:Elvis Presley in Germany.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
-        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c"
+        "url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_in_Germany.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:SixtenE_ElvisP_200dpi.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
+        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c",
         "title": "File:SixtenE ElvisP 200dpi.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1958",
-        "indexSHA256": "a833c67b89a34eade3a32baef93edf1ea2e99606700f4c9535752b985606405c"
+        "url": "https://commons.wikimedia.org/wiki/File:SixtenE_ElvisP_200dpi.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:49th_Armored_Division_soldiers_dismounting_from_M113_during_exercise,_1961.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1961",
+        "indexSHA256": "ed2022d30a3dab97eeb7eea1ff237f32550f6ffb40c9341d4f91721e5c9ae9d5",
         "title": "File:49th Armored Division soldiers dismounting from M113 during exercise, 1961.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1961",
-        "indexSHA256": "ed2022d30a3dab97eeb7eea1ff237f32550f6ffb40c9341d4f91721e5c9ae9d5"
+        "url": "https://commons.wikimedia.org/wiki/File:49th_Armored_Division_soldiers_dismounting_from_M113_during_exercise,_1961.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Park_Chung-hee,_1961-August-21.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1961",
+        "indexSHA256": "ed2022d30a3dab97eeb7eea1ff237f32550f6ffb40c9341d4f91721e5c9ae9d5",
         "title": "File:Park Chung-hee, 1961-August-21.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1961",
-        "indexSHA256": "ed2022d30a3dab97eeb7eea1ff237f32550f6ffb40c9341d4f91721e5c9ae9d5"
+        "url": "https://commons.wikimedia.org/wiki/File:Park_Chung-hee,_1961-August-21.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:1st_TOW_concept_mockup.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1964",
+        "indexSHA256": "1943ec5c2a89e0b6b4c081d1c6b2952378f89d54d70c729a0e47d434965f17dd",
         "title": "File:1st TOW concept mockup.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1964",
-        "indexSHA256": "1943ec5c2a89e0b6b4c081d1c6b2952378f89d54d70c729a0e47d434965f17dd"
+        "url": "https://commons.wikimedia.org/wiki/File:1st_TOW_concept_mockup.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:LtCol_Holzbauer_CO_BLT,_V22_Steelpike_I,_Huelva,_Spain,_1964.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1964",
+        "indexSHA256": "1943ec5c2a89e0b6b4c081d1c6b2952378f89d54d70c729a0e47d434965f17dd",
         "title": "File:LtCol Holzbauer CO BLT, V22 Steelpike I, Huelva, Spain, 1964.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1964",
-        "indexSHA256": "1943ec5c2a89e0b6b4c081d1c6b2952378f89d54d70c729a0e47d434965f17dd"
+        "url": "https://commons.wikimedia.org/wiki/File:LtCol_Holzbauer_CO_BLT,_V22_Steelpike_I,_Huelva,_Spain,_1964.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Steelpike_I_Lt_Tom_Hoppe_Air_Liaison_Officer_BLT_V22,_Huelva,_Spain,_1964.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1964",
+        "indexSHA256": "1943ec5c2a89e0b6b4c081d1c6b2952378f89d54d70c729a0e47d434965f17dd",
         "title": "File:Steelpike I Lt Tom Hoppe Air Liaison Officer BLT V22, Huelva, Spain, 1964.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1964",
-        "indexSHA256": "1943ec5c2a89e0b6b4c081d1c6b2952378f89d54d70c729a0e47d434965f17dd"
+        "url": "https://commons.wikimedia.org/wiki/File:Steelpike_I_Lt_Tom_Hoppe_Air_Liaison_Officer_BLT_V22,_Huelva,_Spain,_1964.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:B_Troop,_1st_Squadron,_4th_Cavalry_troops_examine_a_captured_SKS_carbine.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:B Troop, 1st Squadron, 4th Cavalry troops examine a captured SKS carbine.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:B_Troop,_1st_Squadron,_4th_Cavalry_troops_examine_a_captured_SKS_carbine.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Chaplain_and_Major_General_Lewis_J._Fields_on_Easter_Sunday,_10_April_1966_(5643599820).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:Chaplain and Major General Lewis J. Fields on Easter Sunday, 10 April 1966 (5643599820).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:Chaplain_and_Major_General_Lewis_J._Fields_on_Easter_Sunday,_10_April_1966_(5643599820).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Company_C,_1st_Battalion,_18th_Infantry_grenadier.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:Company C, 1st Battalion, 18th Infantry grenadier.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:Company_C,_1st_Battalion,_18th_Infantry_grenadier.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Crew_chief_checks_the_tail_rotor_on_a_UH-1D.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:Crew chief checks the tail rotor on a UH-1D.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:Crew_chief_checks_the_tail_rotor_on_a_UH-1D.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Crew_chief_mounts_an_M60_on_a_UH-1D.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:Crew chief mounts an M60 on a UH-1D.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:Crew_chief_mounts_an_M60_on_a_UH-1D.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:LT_Gen_John_A._Heintges_with_3rd_Brigade,_25th_Infantry_Division_commander_at_Ban_Me_Thuot.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:LT Gen John A. Heintges with 3rd Brigade, 25th Infantry Division commander at Ban Me Thuot.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:LT_Gen_John_A._Heintges_with_3rd_Brigade,_25th_Infantry_Division_commander_at_Ban_Me_Thuot.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:LTG_John_A._Heintges,_meets_the_mascot_of_HQ_Company,_14th_Infantry.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:LTG John A. Heintges, meets the mascot of HQ Company, 14th Infantry.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:LTG_John_A._Heintges,_meets_the_mascot_of_HQ_Company,_14th_Infantry.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:MG_Harry_W._O._Kinnard,_CG,_1st_Cavalry_Division_(Airmobile)_receives_a_briefing.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:MG Harry W. O. Kinnard, CG, 1st Cavalry Division (Airmobile) receives a briefing.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:MG_Harry_W._O._Kinnard,_CG,_1st_Cavalry_Division_(Airmobile)_receives_a_briefing.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:MG_Harry_W._O._Kinnard,_CG,_1st_Cavalry_Division_(Airmobile),_consults_with_Col_John_J._Hennessey.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:MG Harry W. O. Kinnard, CG, 1st Cavalry Division (Airmobile), consults with Col John J. Hennessey.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:MG_Harry_W._O._Kinnard,_CG,_1st_Cavalry_Division_(Airmobile),_consults_with_Col_John_J._Hennessey.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:US_Navy_Chief_Petty_Officer_guards_an_RAAF_Caribou_at_An_Thoi.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
+        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7",
         "title": "File:US Navy Chief Petty Officer guards an RAAF Caribou at An Thoi.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1966",
-        "indexSHA256": "56703eb21f49fc08f0d1c2ef5bfce5c624689a18a1ada9c423b8ad105809a7d7"
+        "url": "https://commons.wikimedia.org/wiki/File:US_Navy_Chief_Petty_Officer_guards_an_RAAF_Caribou_at_An_Thoi.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:AATTV_advisers_at_Dong_Ha_Combat_Base,_May_1970.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
+        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce",
         "title": "File:AATTV advisers at Dong Ha Combat Base, May 1970.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
-        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce"
+        "url": "https://commons.wikimedia.org/wiki/File:AATTV_advisers_at_Dong_Ha_Combat_Base,_May_1970.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:AKVIS_HC-N,_Shrpns100_HC-N,_PDN_Framecrop_-_Load_carrying_equipment_on_G._I._Color_Film_Negative_NSSC_Photo_Collection_(10_November_1970)_000299_image_primary(.png).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
+        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce",
         "title": "File:AKVIS HC-N, Shrpns100 HC-N, PDN Framecrop - Load carrying equipment on G. I. Color Film Negative NSSC Photo Collection (10 November 1970) 000299 image primary(.png).jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
-        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce"
+        "url": "https://commons.wikimedia.org/wiki/File:AKVIS_HC-N,_Shrpns100_HC-N,_PDN_Framecrop_-_Load_carrying_equipment_on_G._I._Color_Film_Negative_NSSC_Photo_Collection_(10_November_1970)_000299_image_primary(.png).jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Battery_A,_4th_Battalion,_42nd_Artillery_mail_call_at_Firebase_Navel.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
+        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce",
         "title": "File:Battery A, 4th Battalion, 42nd Artillery mail call at Firebase Navel.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
-        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce"
+        "url": "https://commons.wikimedia.org/wiki/File:Battery_A,_4th_Battalion,_42nd_Artillery_mail_call_at_Firebase_Navel.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Company_D,_503rd_Infantry_CO_receives_medical_treatment.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
+        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce",
         "title": "File:Company D, 503rd Infantry CO receives medical treatment.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
-        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce"
+        "url": "https://commons.wikimedia.org/wiki/File:Company_D,_503rd_Infantry_CO_receives_medical_treatment.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Radio_room_at_Firebase_Beaver.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
+        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce",
         "title": "File:Radio room at Firebase Beaver.jpg",
-        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
-        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce"
+        "url": "https://commons.wikimedia.org/wiki/File:Radio_room_at_Firebase_Beaver.jpg"
       },
       {
-        "url": "https://commons.wikimedia.org/wiki/File:Soldier_checks_grid_coordinates_at_Firebase_Beaver.jpg",
-        "title": "File:Soldier checks grid coordinates at Firebase Beaver.jpg",
         "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1970",
-        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce"
+        "indexSHA256": "a26a151db8acd19e9ab6a65721401e13a107c423fa5ddbcf1ecaa00e972762ce",
+        "title": "File:Soldier checks grid coordinates at Firebase Beaver.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Soldier_checks_grid_coordinates_at_Firebase_Beaver.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:101st_Airborne_Division_platoon_leader_holds_the_American_flag_after_it_was_lowered_over_Firebase_Birmingham.jpg",
+        "title": "File:101st Airborne Division platoon leader holds the American flag after it was lowered over Firebase Birmingham.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:101st_Airborne_Division_soldier_awaits_helicopter_transport_at_Firebase_Birmingham_after_turnover_to_the_ARVN.jpg",
+        "title": "File:101st Airborne Division soldier awaits helicopter transport at Firebase Birmingham after turnover to the ARVN.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:101st_Airborne_Division_soldier_leaves_the_outprocessing_center_at_Camp_Campbell.jpg",
+        "title": "File:101st Airborne Division soldier leaves the outprocessing center at Camp Campbell.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:12th_Combat_Air_Group_pilots_check_a_TOW_missile_on_a_UH-1B.jpg",
+        "title": "File:12th Combat Air Group pilots check a TOW missile on a UH-1B.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:A_typist_at_the_out-processing_center_helps_members_of_the_101st_Airborne_Division_with_their_paperwork.jpg",
+        "title": "File:A typist at the out-processing center helps members of the 101st Airborne Division with their paperwork.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:CDR_E.H.Belton,_CEC,_USN_showing_housing_for_Vietnamese_Navy_families_at_Long_Binh,_Vietnam.jpg",
+        "title": "File:CDR E.H.Belton, CEC, USN showing housing for Vietnamese Navy families at Long Binh, Vietnam.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Company_A,_1st_Battalion,_327th_Infantry_stands_in_formation_after_arriving_at_Phu_Bai_Combat_Base.jpg",
+        "title": "File:Company A, 1st Battalion, 327th Infantry stands in formation after arriving at Phu Bai Combat Base.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Firebase_Birmingham_turnover_ceremony,_1_February_1972.jpg",
+        "title": "File:Firebase Birmingham turnover ceremony, 1 February 1972.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Kontum_Province_Senior_Advisor_and_his_ARVN_counterpart_inspect_the_defenses_in_the_eastern_section_of_Kontum.jpg",
+        "title": "File:Kontum Province Senior Advisor and his ARVN counterpart inspect the defenses in the eastern section of Kontum.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:M16A1_PVS-2.JPEG",
+        "title": "File:M16A1 PVS-2.JPEG",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Members_of_the_4th_Battalion_(Aerial_Artillery),_77th_Field_Artillery_stands_down_at_Camp_Eagle.jpg",
+        "title": "File:Members of the 4th Battalion (Aerial Artillery), 77th Field Artillery stands down at Camp Eagle.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:MG_Thomas_M._Tarpley,_CG,_101st_Airborne_Division,_talks_with_MG_Than_Van_Phu,_CG_1st_ARVN_Division.jpg",
+        "title": "File:MG Thomas M. Tarpley, CG, 101st Airborne Division, talks with MG Than Van Phu, CG 1st ARVN Division.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:POLICE_AND_NATIONAL_GUARDSMEN_HELPED_MAINTAIN_LAW_AND_ORDER._(SEQUENCE)_(FROM_THE_DOCUMERICA-1_EXHIBITION._FOR_OTHER..._-_NARA_-_552930.jpg",
+        "title": "File:POLICE AND NATIONAL GUARDSMEN HELPED MAINTAIN LAW AND ORDER. (SEQUENCE) (FROM THE DOCUMERICA-1 EXHIBITION. FOR OTHER... - NARA - 552930.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sammy_Davis,_Jr._with_troops_at_Bien_Hoa_Air_Force_Base.jpg",
+        "title": "File:Sammy Davis, Jr. with troops at Bien Hoa Air Force Base.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sammy_Davis,_Jr.,_checks_out_an_AH-1G_Cobra_gunship.jpg",
+        "title": "File:Sammy Davis, Jr., checks out an AH-1G Cobra gunship.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sammy_Davis,_Jr.,_greets_a_member_of_the_1st_Cavalry_Division_(Airmobile),_at_Fire_Support_Base_%22Crossed_Sabers%22.jpg",
+        "title": "File:Sammy Davis, Jr., greets a member of the 1st Cavalry Division (Airmobile), at Fire Support Base \"Crossed Sabers\".jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sammy_Davis,_Jr.,_performs_for_members_of_the_1st_Cavalry_Division_(Airmobile).jpg",
+        "title": "File:Sammy Davis, Jr., performs for members of the 1st Cavalry Division (Airmobile).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sammy_Davis,_Jr.,_talks_with_members_of_the_1st_Cavalry_Division_(Airmobile).jpg",
+        "title": "File:Sammy Davis, Jr., talks with members of the 1st Cavalry Division (Airmobile).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sammy_Davis,_Jr.,_talks_with_members_of_the_3rd_Brigade,_1st_Cavalry_Division_(Airmobile).jpg",
+        "title": "File:Sammy Davis, Jr., talks with members of the 3rd Brigade, 1st Cavalry Division (Airmobile).jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Senior_Advisor_and_ARVN_officers_inspect_the_defenses_on_the_western_perimeter_of_Kontum.jpg",
+        "title": "File:Senior Advisor and ARVN officers inspect the defenses on the western perimeter of Kontum.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1972",
+        "indexSHA256": "581e36ae54a0035f141f1c7d0049dbf474d217bd881c7015a7803971cb5e2a38"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:1977_Worldwide_Security_Police_Marksmanship_Matches.JPEG",
+        "title": "File:1977 Worldwide Security Police Marksmanship Matches.JPEG",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1977",
+        "indexSHA256": "7ad9c447c2856c907b5e0edc92bb3ed35ba762944acf8dd5225176106a8c56ab"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:A_US_Army_soldier_carries_equipment_away_from_an_M48_Chaparral_low-altitude_self-propelled_surface-to-air_missile_system_-_DPLA_-_dc98fe279a32e1c22ac88cd4bd172272.jpeg",
+        "title": "File:A US Army soldier carries equipment away from an M48 Chaparral low-altitude self-propelled surface-to-air missile system - DPLA - dc98fe279a32e1c22ac88cd4bd172272.jpeg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1977",
+        "indexSHA256": "7ad9c447c2856c907b5e0edc92bb3ed35ba762944acf8dd5225176106a8c56ab"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:DA-ST-84-04995.jpg",
+        "title": "File:DA-ST-84-04995.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1977",
+        "indexSHA256": "7ad9c447c2856c907b5e0edc92bb3ed35ba762944acf8dd5225176106a8c56ab"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Gaafar_Nimeiry_DF-ST-82-10080.jpg",
+        "title": "File:Gaafar Nimeiry DF-ST-82-10080.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1981",
+        "indexSHA256": "b14a06ba77ca656ed86e0cea1a0302c7f5a01dcc0657efe4e2439ca2f494d9d0"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:SA-2_Guideline_missile.JPEG",
+        "title": "File:SA-2 Guideline missile.JPEG",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1981",
+        "indexSHA256": "b14a06ba77ca656ed86e0cea1a0302c7f5a01dcc0657efe4e2439ca2f494d9d0"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:A_U.S._Army_M1_Abrams_tanks_kicks_up_a_cloud_of_dust_in_the_German_countryside_while_participating_in_REFORGER_%2782,_the_multi-national_military_training_exercise.jpg",
+        "title": "File:A U.S. Army M1 Abrams tanks kicks up a cloud of dust in the German countryside while participating in REFORGER '82, the multi-national military training exercise.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1982",
+        "indexSHA256": "b5809ae1626e229d2cc4b6070a852f466da9d9bb083e179f2e796699f0b82018"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:DF-ST-82-08000.jpg",
+        "title": "File:DF-ST-82-08000.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1982",
+        "indexSHA256": "b5809ae1626e229d2cc4b6070a852f466da9d9bb083e179f2e796699f0b82018"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:LT._Alaaeldin_Hussein_of_Egypt_participates_in_an_exercise_during_multi-national_ranger_training_at_the_Dahlonega_Ranger_Camp.jpg",
+        "title": "File:LT. Alaaeldin Hussein of Egypt participates in an exercise during multi-national ranger training at the Dahlonega Ranger Camp.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1982",
+        "indexSHA256": "b5809ae1626e229d2cc4b6070a852f466da9d9bb083e179f2e796699f0b82018"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:NMARNG.jpg",
+        "title": "File:NMARNG.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1982",
+        "indexSHA256": "b5809ae1626e229d2cc4b6070a852f466da9d9bb083e179f2e796699f0b82018"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:A_43rd_Strategic_Wing_B-52G_Stratofortress_aircraft_is_serviced_on_the_flight_line_prior_to_an_aerial_mining_mission_over_South_Korea_during_Exercise_TEAM_SPIRIT_%2785_-_DPLA_-_08b73d75958eefefcd66dec28a29f000.jpeg",
+        "title": "File:A 43rd Strategic Wing B-52G Stratofortress aircraft is serviced on the flight line prior to an aerial mining mission over South Korea during Exercise TEAM SPIRIT '85 - DPLA - 08b73d75958eefefcd66dec28a29f000.jpeg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1985",
+        "indexSHA256": "ac7e4e95de210eac70c421e2af4a499f651090036c65e17e10c85425fbe38f2c"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:U.S._Marines_attach_a_towing_cable_to_an_M-151_Light_Utility_Vehicel_stuck_in_the_surf_during_the_multinational_joint_service_Exercise_BRIGHT_STAR%2785_-_DPLA_-_1db303a54167f3fb14dbe3b6129153f9.jpeg",
+        "title": "File:U.S. Marines attach a towing cable to an M-151 Light Utility Vehicel stuck in the surf during the multinational joint service Exercise BRIGHT STAR'85 - DPLA - 1db303a54167f3fb14dbe3b6129153f9.jpeg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1985",
+        "indexSHA256": "ac7e4e95de210eac70c421e2af4a499f651090036c65e17e10c85425fbe38f2c"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:US_Army_Special_Forces_inspect_Clombian_paratroopers.jpg",
+        "title": "File:US Army Special Forces inspect Clombian paratroopers.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1985",
+        "indexSHA256": "ac7e4e95de210eac70c421e2af4a499f651090036c65e17e10c85425fbe38f2c"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:US_soliders_arrived_in_Germany_for_the_exercise_REFORGER.JPEG",
+        "title": "File:US soliders arrived in Germany for the exercise REFORGER.JPEG",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1990",
+        "indexSHA256": "c572cc64363883519b6824ded4afedbd58e62bf65ac6125b908e26de23051ca0"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:DN-SC-91-10896.jpg",
+        "title": "File:DN-SC-91-10896.jpg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1991",
+        "indexSHA256": "7aa714c452964289e50480191bd0d7a9c4e6fa8d7cbeb1a381cde3d6513f9873"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Seabees_from_Naval_Mobile_Construction_Battalion_133_(NMCB-133)_gather_in_a_courtyard_to_receive_instructions_upon_their_arrival_in_Zakhu._The_Seabees_were_dispatched_to_Iraq_from_t_-_DPLA_-_698adb14546a70ef7bb71de5b544cc0c.jpeg",
+        "title": "File:Seabees from Naval Mobile Construction Battalion 133 (NMCB-133) gather in a courtyard to receive instructions upon their arrival in Zakhu. The Seabees were dispatched to Iraq from t - DPLA - 698adb14546a70ef7bb71de5b544cc0c.jpeg",
+        "discoveredVia": "https://commons.wikimedia.org/wiki/Category:OG-107_utility_uniform_in_1991",
+        "indexSHA256": "7aa714c452964289e50480191bd0d7a9c4e6fa8d7cbeb1a381cde3d6513f9873"
       }
     ]
   }
